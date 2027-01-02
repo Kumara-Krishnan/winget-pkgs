@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KumaraKrishnan.Feedwale
+PackageVersion: 1.2653.2.0
+Platform:
+- Windows.Desktop
+- Windows.Universal
+MinimumOSVersion: 10.0.26100.0
+InstallerType: msix
+UpgradeBehavior: install
+PackageFamilyName: 10676KwisatzHaderach.Feedwale_ndsv3cjn3rcm4
+Capabilities:
+- internetClient
+- systemAIModels
+RestrictedCapabilities:
+- runFullTrust
+ReleaseDate: 2027-01-02
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.kumarakrishnan.me/feedwale/1.2653.2.0/10676KwisatzHaderach.Feedwale_1.2653.2.0_neutral.msixbundle
+  InstallerSha256: 6F8558F864984D2B89FB53077237A4F46A50E6CC6B1A2DD9EAD0A62F82C04933
+  SignatureSha256: 58F918E0E31618127EAE4ECD430D26038E0C0704319C258F001A3CD16163D148
+- Architecture: arm64
+  InstallerUrl: https://downloads.kumarakrishnan.me/feedwale/1.2653.2.0/10676KwisatzHaderach.Feedwale_1.2653.2.0_neutral.msixbundle
+  InstallerSha256: 6F8558F864984D2B89FB53077237A4F46A50E6CC6B1A2DD9EAD0A62F82C04933
+  SignatureSha256: 58F918E0E31618127EAE4ECD430D26038E0C0704319C258F001A3CD16163D148
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.WindowsAppRuntime.2
+    MinimumVersion: 2.6.5.0
+ManifestType: installer
+ManifestVersion: 1.28.0
